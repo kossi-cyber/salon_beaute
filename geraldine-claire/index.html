@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Géraldine Claire — Salon de Coiffure</title>
+  <meta name="description" content="Géraldine Claire — Salon de coiffure d'exception. Coupes, colorations, soins et coiffures créatives pour sublimer votre beauté." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ░░ LOADER ░░ -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <p class="loader__name">Géraldine Claire</p>
+      <div class="loader__bar"><div class="loader__fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ░░ NAVIGATION ░░ -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">
+      <a href="#accueil">
+        <span class="nav__logo-gc">GC</span>
+        <span class="nav__logo-text">Géraldine Claire</span>
+      </a>
+    </div>
+    <ul class="nav__links">
+      <li><a href="#accueil" class="nav__link">Accueil</a></li>
+      <li><a href="#about" class="nav__link">À propos</a></li>
+      <li><a href="#services" class="nav__link">Services</a></li>
+      <li><a href="#galerie" class="nav__link">Galerie</a></li>
+      <li><a href="#temoignages" class="nav__link">Témoignages</a></li>
+      <li><a href="#contact" class="nav__link nav__link--cta">Réserver</a></li>
+    </ul>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ░░ MOBILE MENU ░░ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#accueil" class="mobile-link">Accueil</a></li>
+      <li><a href="#about" class="mobile-link">À propos</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#galerie" class="mobile-link">Galerie</a></li>
+      <li><a href="#temoignages" class="mobile-link">Témoignages</a></li>
+      <li><a href="#contact" class="mobile-link">Réserver</a></li>
+    </ul>
+  </div>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ HERO ░░                    -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section class="hero" id="accueil">
+    <div class="hero__bg">
+      <img src="images/hero-bg.jpg" alt="Salon Géraldine Claire" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Salon de Coiffure</p>
+      <h1 class="hero__title reveal">
+        <em>Géraldine</em><br>Claire
+      </h1>
+      <p class="hero__sub reveal">L'art de sublimer chaque chevelure,<br>une création unique à la fois.</p>
+      <div class="hero__actions reveal">
+        <a href="#contact" class="btn btn--gold">Prendre rendez-vous</a>
+        <a href="#services" class="btn btn--ghost">Découvrir nos soins</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Défiler</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+    <div class="hero__badge">
+      <svg viewBox="0 0 120 120" class="hero__badge-ring">
+        <path id="circlePath" d="M 60,60 m -45,0 a 45,45 0 1,1 90,0 a 45,45 0 1,1 -90,0"/>
+        <text>
+          <textPath href="#circlePath">★ Expertise · Passion · Élégance · Créativité ·</textPath>
+        </text>
+      </svg>
+      <span class="hero__badge-center">GC</span>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ MARQUEE ░░                 -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Coupe &amp; Brushing</span><span class="marquee__sep">✦</span>
+      <span>Coloration</span><span class="marquee__sep">✦</span>
+      <span>Soins Kératine</span><span class="marquee__sep">✦</span>
+      <span>Tresses &amp; Nattes</span><span class="marquee__sep">✦</span>
+      <span>Extensions</span><span class="marquee__sep">✦</span>
+      <span>Coiffure de Mariée</span><span class="marquee__sep">✦</span>
+      <span>Lissage Brésilien</span><span class="marquee__sep">✦</span>
+      <span>Coupe &amp; Brushing</span><span class="marquee__sep">✦</span>
+      <span>Coloration</span><span class="marquee__sep">✦</span>
+      <span>Soins Kératine</span><span class="marquee__sep">✦</span>
+      <span>Tresses &amp; Nattes</span><span class="marquee__sep">✦</span>
+      <span>Extensions</span><span class="marquee__sep">✦</span>
+      <span>Coiffure de Mariée</span><span class="marquee__sep">✦</span>
+      <span>Lissage Brésilien</span><span class="marquee__sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ À PROPOS ░░                -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section class="about" id="about">
+    <div class="about__grid">
+      <div class="about__images">
+        <div class="about__img-main reveal-left">
+          <img src="images/about-main.jpg" alt="Géraldine Claire coiffeuse" />
+        </div>
+        <div class="about__img-accent reveal-left" style="animation-delay:.2s">
+          <img src="images/about-accent.jpg" alt="Détail salon" />
+          <div class="about__img-badge">
+            <strong>+10</strong>
+            <span>ans d'expérience</span>
+          </div>
+        </div>
+      </div>
+      <div class="about__content">
+        <p class="section-eyebrow reveal">À propos</p>
+        <h2 class="section-title reveal">La passion<br>au bout<br>des doigts</h2>
+        <p class="about__text reveal">
+          Géraldine Claire, c'est l'histoire d'une femme éprise de beauté et de créativité qui a transformé sa passion pour la coiffure en un art véritable. Après plus de <strong>10 ans d'expérience</strong> dans les plus grands salons, elle a ouvert son propre espace — un lieu chaleureux où chaque cliente est reçue comme une invitée d'honneur.
+        </p>
+        <p class="about__text reveal">
+          Son approche ? Écouter, conseiller et sublimer. Parce que chaque chevelure est unique, Géraldine prend le temps de comprendre votre style, votre personnalité et vos envies pour créer une coiffure qui vous ressemble vraiment.
+        </p>
+        <div class="about__stats reveal">
+          <div class="about__stat">
+            <strong>1 200+</strong>
+            <span>Clientes satisfaites</span>
+          </div>
+          <div class="about__stat">
+            <strong>10+</strong>
+            <span>Années d'expertise</span>
+          </div>
+          <div class="about__stat">
+            <strong>50+</strong>
+            <span>Services proposés</span>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn--gold reveal">Rencontrer Géraldine</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ SERVICES ░░                -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services__header">
+        <p class="section-eyebrow reveal">Nos Services</p>
+        <h2 class="section-title reveal">Des soins d'exception<br>pour chaque style</h2>
+      </div>
+      <div class="services__grid">
+
+        <div class="service-card reveal">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M32 8 C18 8 8 18 8 32 C8 46 18 56 32 56"/>
+              <path d="M32 8 C46 8 56 18 56 32 C56 46 46 56 32 56"/>
+              <line x1="20" y1="32" x2="44" y2="32"/>
+              <circle cx="32" cy="20" r="4"/>
+            </svg>
+          </div>
+          <h3>Coupe &amp; Brushing</h3>
+          <p>Coupe personnalisée selon la morphologie et le style, suivi d'un brushing professionnel pour un résultat brillant et structuré.</p>
+          <div class="service-card__price">À partir de <strong>8 000 FCFA</strong></div>
+        </div>
+
+        <div class="service-card reveal" style="animation-delay:.1s">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="32" cy="32" r="20"/>
+              <circle cx="32" cy="32" r="10"/>
+              <circle cx="32" cy="32" r="3" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+          <h3>Coloration &amp; Mèches</h3>
+          <p>Colorations tendance, balayage, ombré hair, mèches et techniques de décoloration pour illuminer votre chevelure.</p>
+          <div class="service-card__price">À partir de <strong>15 000 FCFA</strong></div>
+        </div>
+
+        <div class="service-card reveal" style="animation-delay:.2s">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M16 48 Q32 20 48 48"/>
+              <path d="M20 40 Q32 28 44 40"/>
+              <line x1="32" y1="16" x2="32" y2="8"/>
+              <circle cx="32" cy="6" r="3"/>
+            </svg>
+          </div>
+          <h3>Tresses &amp; Nattes</h3>
+          <p>Box braids, tresses africaines, cornrows, nattes collées — un art ancestral revisité avec modernité et précision.</p>
+          <div class="service-card__price">À partir de <strong>20 000 FCFA</strong></div>
+        </div>
+
+        <div class="service-card reveal" style="animation-delay:.3s">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 48 C24 48 20 32 32 20 C44 32 40 48 40 48"/>
+              <path d="M28 48 C28 40 32 32 32 32"/>
+              <path d="M36 48 C36 40 32 32 32 32"/>
+              <path d="M20 48 L44 48"/>
+            </svg>
+          </div>
+          <h3>Soins &amp; Traitements</h3>
+          <p>Soins kératine, lissage brésilien, traitements hydratants et protéinés pour redonner vie et éclat à vos cheveux.</p>
+          <div class="service-card__price">À partir de <strong>25 000 FCFA</strong></div>
+        </div>
+
+        <div class="service-card reveal" style="animation-delay:.4s">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M32 12 L36 24 L48 24 L38 32 L42 44 L32 36 L22 44 L26 32 L16 24 L28 24 Z"/>
+            </svg>
+          </div>
+          <h3>Coiffure de Mariée</h3>
+          <p>Chignon, coiffure romantique, tresse couronne — pour que votre jour le plus beau soit aussi le plus éblouissant.</p>
+          <div class="service-card__price">À partir de <strong>40 000 FCFA</strong></div>
+        </div>
+
+        <div class="service-card reveal" style="animation-delay:.5s">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="16" y="20" width="32" height="28" rx="4"/>
+              <path d="M24 20 V16 C24 13 28 12 32 12 C36 12 40 13 40 16 V20"/>
+              <line x1="32" y1="30" x2="32" y2="38"/>
+              <line x1="28" y1="34" x2="36" y2="34"/>
+            </svg>
+          </div>
+          <h3>Extensions</h3>
+          <p>Pose d'extensions naturelles ou synthétiques pour gagner en longueur, en volume et en densité selon vos désirs.</p>
+          <div class="service-card__price">À partir de <strong>35 000 FCFA</strong></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ GALERIE ░░                 -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section class="galerie" id="galerie">
+    <div class="container">
+      <p class="section-eyebrow reveal">Galerie</p>
+      <h2 class="section-title reveal">Nos plus belles<br>réalisations</h2>
+    </div>
+    <div class="galerie__grid">
+      <div class="galerie__item galerie__item--tall reveal-scale">
+        <img src="images/gallery-1.jpg" alt="Coiffure 1" />
+        <div class="galerie__overlay"><span>Tresses couronne</span></div>
+      </div>
+      <div class="galerie__item reveal-scale" style="animation-delay:.1s">
+        <img src="images/gallery-2.jpg" alt="Coiffure 2" />
+        <div class="galerie__overlay"><span>Balayage doré</span></div>
+      </div>
+      <div class="galerie__item reveal-scale" style="animation-delay:.2s">
+        <img src="images/gallery-3.jpg" alt="Coiffure 3" />
+        <div class="galerie__overlay"><span>Box braids</span></div>
+      </div>
+      <div class="galerie__item galerie__item--wide reveal-scale" style="animation-delay:.15s">
+        <img src="images/gallery-4.jpg" alt="Coiffure 4" />
+        <div class="galerie__overlay"><span>Chignon mariage</span></div>
+      </div>
+      <div class="galerie__item reveal-scale" style="animation-delay:.3s">
+        <img src="images/gallery-5.jpg" alt="Coiffure 5" />
+        <div class="galerie__overlay"><span>Lissage kératine</span></div>
+      </div>
+      <div class="galerie__item reveal-scale" style="animation-delay:.4s">
+        <img src="images/gallery-6.jpg" alt="Coiffure 6" />
+        <div class="galerie__overlay"><span>Coupe moderne</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ POURQUOI NOUS ░░           -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section class="why">
+    <div class="why__inner">
+      <div class="why__text">
+        <p class="section-eyebrow reveal">Pourquoi nous choisir</p>
+        <h2 class="section-title reveal">Une expérience<br>unique à chaque visite</h2>
+        <p class="why__desc reveal">Chez Géraldine Claire, nous croyons que la coiffure est bien plus qu'un soin — c'est une expérience de bien-être et de confiance en soi.</p>
+      </div>
+      <div class="why__features">
+        <div class="why__feature reveal">
+          <div class="why__feature-num">01</div>
+          <div>
+            <h4>Écoute personnalisée</h4>
+            <p>Un diagnostic complet avant chaque prestation pour comprendre vos besoins et adapter notre approche.</p>
+          </div>
+        </div>
+        <div class="why__feature reveal" style="animation-delay:.1s">
+          <div class="why__feature-num">02</div>
+          <div>
+            <h4>Produits premium</h4>
+            <p>Nous n'utilisons que des produits capillaires haut de gamme, respectueux de vos cheveux et du cuir chevelu.</p>
+          </div>
+        </div>
+        <div class="why__feature reveal" style="animation-delay:.2s">
+          <div class="why__feature-num">03</div>
+          <div>
+            <h4>Ambiance raffinée</h4>
+            <p>Un cadre élégant et apaisant, conçu pour que vous vous sentiez comme dans un cocon de luxe.</p>
+          </div>
+        </div>
+        <div class="why__feature reveal" style="animation-delay:.3s">
+          <div class="why__feature-num">04</div>
+          <div>
+            <h4>Résultats garantis</h4>
+            <p>Votre satisfaction est notre priorité absolue. Nous ne vous laissons partir que pleinement heureuse.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ TÉMOIGNAGES ░░             -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section class="temoignages" id="temoignages">
+    <div class="container">
+      <p class="section-eyebrow reveal">Témoignages</p>
+      <h2 class="section-title reveal">Ce que disent<br>nos clientes</h2>
+      <div class="temoignages__slider" id="slider">
+        <div class="temoignages__track" id="sliderTrack">
+
+          <div class="temoignage-card">
+            <div class="temoignage-card__stars">★★★★★</div>
+            <p class="temoignage-card__text">« Géraldine a transformé mes cheveux abîmés en une magnifique chevelure brillante et soyeuse. Son professionnalisme et sa gentillesse sont incomparables. Je ne vais nulle part ailleurs ! »</p>
+            <div class="temoignage-card__author">
+              <div class="temoignage-card__avatar">
+                <img src="images/client-1.jpg" alt="Aminata" />
+              </div>
+              <div>
+                <strong>Aminata K.</strong>
+                <span>Douala</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="temoignage-card">
+            <div class="temoignage-card__stars">★★★★★</div>
+            <p class="temoignage-card__text">« J'ai confié à Géraldine mes cheveux pour mon mariage. Le résultat était féérique ! Mes invitées n'en revenaient pas. Merci du fond du cœur pour cette magie. »</p>
+            <div class="temoignage-card__author">
+              <div class="temoignage-card__avatar">
+                <img src="images/client-2.jpg" alt="Sandra" />
+              </div>
+              <div>
+                <strong>Sandra M.</strong>
+                <span>Yaoundé</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="temoignage-card">
+            <div class="temoignage-card__stars">★★★★★</div>
+            <p class="temoignage-card__text">« Mes tresses n'ont jamais été aussi parfaites. Géraldine est une vraie artiste. La précision de son travail et son sens du détail sont extraordinaires. Je la recommande les yeux fermés ! »</p>
+            <div class="temoignage-card__author">
+              <div class="temoignage-card__avatar">
+                <img src="images/client-3.jpg" alt="Christelle" />
+              </div>
+              <div>
+                <strong>Christelle N.</strong>
+                <span>Bafoussam</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="temoignage-card">
+            <div class="temoignage-card__stars">★★★★★</div>
+            <p class="temoignage-card__text">« L'ambiance du salon est divine, le service est royal. Géraldine prend vraiment le temps d'écouter et de conseiller. Ma coloration est exactement celle que je rêvais d'avoir ! »</p>
+            <div class="temoignage-card__author">
+              <div class="temoignage-card__avatar">
+                <img src="images/client-4.jpg" alt="Marlène" />
+              </div>
+              <div>
+                <strong>Marlène D.</strong>
+                <span>Douala</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="temoignages__controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Précédent">←</button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-btn" id="nextBtn" aria-label="Suivant">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ CTA BANDE ░░               -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section class="cta-band">
+    <div class="cta-band__bg">
+      <img src="images/cta-bg.jpg" alt="" />
+      <div class="cta-band__overlay"></div>
+    </div>
+    <div class="cta-band__content reveal">
+      <h2>Offrez-vous le salon<br>que vous méritez</h2>
+      <p>Réservez dès aujourd'hui et laissez Géraldine révéler votre beauté.</p>
+      <a href="#contact" class="btn btn--gold">Prendre rendez-vous</a>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ CONTACT / RÉSERVATION ░░   -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <section class="contact" id="contact">
+    <div class="contact__grid">
+      <div class="contact__info">
+        <p class="section-eyebrow reveal">Contact &amp; Réservation</p>
+        <h2 class="section-title reveal">Venez nous rendre visite</h2>
+        <p class="contact__intro reveal">Prenez rendez-vous par téléphone, WhatsApp ou via notre formulaire. Nous vous répondons sous 24h.</p>
+
+        <div class="contact__details reveal">
+          <div class="contact__detail">
+            <div class="contact__detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                <circle cx="12" cy="9" r="2.5"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Adresse</strong>
+              <p>123 Rue de la Beauté, Akwa<br>Douala, Cameroun</p>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 014.5 11.8a19.79 19.79 0 01-3.07-8.67A2 2 0 013.41 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L7.91 8.37a16 16 0 006.72 6.72l1.74-1.74a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Téléphone / WhatsApp</strong>
+              <p><a href="tel:+237699000000">+237 699 000 000</a></p>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Horaires d'ouverture</strong>
+              <p>Lun – Sam : 8h00 – 19h00<br>Dimanche : Sur rendez-vous</p>
+            </div>
+          </div>
+          <div class="contact__detail">
+            <div class="contact__detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:contact@geraldine-claire.cm">contact@geraldine-claire.cm</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__socials reveal">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+          </a>
+          <a href="https://wa.me/237699000000" class="social-link" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="contact__form-wrap reveal">
+        <form class="contact__form" id="contactForm">
+          <h3>Réserver un rendez-vous</h3>
+          <div class="form-group">
+            <input type="text" id="name" name="name" placeholder="Votre nom complet" required />
+            <label for="name">Votre nom complet</label>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="phone" name="phone" placeholder="Votre numéro de téléphone" required />
+            <label for="phone">Téléphone</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" name="email" placeholder="Votre adresse email" />
+            <label for="email">Email (optionnel)</label>
+          </div>
+          <div class="form-group">
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Choisir un service</option>
+              <option>Coupe &amp; Brushing</option>
+              <option>Coloration &amp; Mèches</option>
+              <option>Tresses &amp; Nattes</option>
+              <option>Soins &amp; Traitements</option>
+              <option>Coiffure de Mariée</option>
+              <option>Extensions</option>
+              <option>Autre</option>
+            </select>
+            <label for="service">Service souhaité</label>
+          </div>
+          <div class="form-group">
+            <input type="date" id="date" name="date" required />
+            <label for="date">Date souhaitée</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" name="message" rows="4" placeholder="Un message, une précision..."></textarea>
+            <label for="message">Message</label>
+          </div>
+          <button type="submit" class="btn btn--gold btn--full">Envoyer la demande</button>
+          <div class="form__success" id="formSuccess">
+            ✦ Merci ! Votre demande a bien été envoyée. Géraldine vous contactera bientôt.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <!-- ░░ FOOTER ░░                  -->
+  <!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">GC</div>
+        <p class="footer__tagline">L'art de la coiffure<br>à son plus haut niveau.</p>
+      </div>
+      <div class="footer__nav">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__nav">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Coupe &amp; Brushing</a></li>
+          <li><a href="#services">Coloration</a></li>
+          <li><a href="#services">Tresses &amp; Nattes</a></li>
+          <li><a href="#services">Soins Kératine</a></li>
+          <li><a href="#services">Coiffure Mariée</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>Nous trouver</h4>
+        <p>123 Rue de la Beauté, Akwa<br>Douala, Cameroun</p>
+        <p><a href="tel:+237699000000">+237 699 000 000</a></p>
+        <p>Lun–Sam : 8h – 19h</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Géraldine Claire · Salon de Coiffure · Tous droits réservés</p>
+      <p>Conçu avec ♥ pour sublimer votre beauté</p>
+    </div>
+  </footer>
+
+  <!-- ░░ BACK TO TOP ░░ -->
+  <button class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
